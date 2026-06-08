@@ -1,0 +1,21 @@
+{
+  "name": "mcp-1c-readonly",
+  "version": "0.1.0",
+  "description": "Local MCP server for read-only 1C:Enterprise/BAS investigations through V83.COMConnector.",
+  "type": "module",
+  "bin": {
+    "mcp-1c-readonly": "./src/server.js"
+  },
+  "scripts": {
+    "start": "node ./src/server.js",
+    "smoke": "node ./src/server.js --help"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "zod": "^3.25.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

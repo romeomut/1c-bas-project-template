@@ -1,0 +1,59 @@
+# Local 1C infobase and runtime files
+/bd/**
+!/bd/.gitkeep
+*.1CD
+*.1CL
+*.cfl
+*.cgr
+*.lgf
+*.lgp
+
+# Configuration dumps are generated per project
+/src/config/**
+!/src/config/.gitkeep
+
+# Work files generated for a concrete task
+/src/work/**
+!/src/work/.gitkeep
+
+# Logs, backups, generated reports, temporary files
+/logs/**
+!/logs/.gitkeep
+/backup/**
+!/backup/.gitkeep
+/reports/**
+!/reports/.gitkeep
+/temp/**
+!/temp/.gitkeep
+/_xml_config_dump/**
+!/_xml_config_dump/.gitkeep
+/_docs_adm/changes/**
+!/_docs_adm/changes/.gitkeep
+
+# Local settings and secrets
+/_tools/settings.env
+/_tools/**/.env
+
+# MCP dependencies and local package-manager noise
+/_tools/mcp-1c-readonly/node_modules/**
+/_tools/mcp-1c-readonly/npm-debug.log*
+/_tools/mcp-1c-readonly/yarn-debug.log*
+/_tools/mcp-1c-readonly/yarn-error.log*
+
+# 1C exported/binary artifacts and task attachments
+*.cf
+*.dt
+*.epf
+*.erf
+*.xlsx
+*.xls
+*.zip
+*.rar
+*.7z
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
